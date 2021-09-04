@@ -1,5 +1,5 @@
 There are **two ways** you can use this software in.
-### 🎯 1. Direct Jar Executing
+# 🎯 1. Direct Jar Executing
 > Java Requirements: Java 8 or higher<br/>
 
 After you download the software, put it in a separate folder and create two directories:
@@ -9,10 +9,10 @@ Your folder should look like shown below:<br/>
 ![image](https://user-images.githubusercontent.com/38810661/132089575-e89d0716-fa7f-4570-8154-48ca7ac41403.png)<br/>
 > Make sure you set it up correctly because the program will not work properly without them.<br/>
 > When you're done setting up everything, run the program to build your resource pack.
-#### 🧭 Output Directory
+## 🧭 Output Directory
 It's the place where your resource pack will be available after the building process.<br/>
 
-#### 🧰 Resources Directory
+## 🧰 Resources Directory
 This directory *feeds* the program with all needed images for the generation of your resource pack.<br/>
 It splits into **three specific groups** of textures.
 - blocks - textures for custom blocks
@@ -24,7 +24,7 @@ After that, you may insert your textures there and run the program to your resou
 
 ![image](https://user-images.githubusercontent.com/38810661/132089844-b7154d72-732f-4d4c-a8a7-e1faa0572fc0.png)
 
-### 💻 2. IDE Executing
+# 💻 2. IDE Executing
 > Source Code uses Java 16<br/>
 > Compiles in a way to be compatible with Java 8 or higher
 
@@ -46,7 +46,7 @@ Example: `-r C:\Users\Mark\Desktop\CoolResourcePack\Resources -o C:\Users\Mark\D
 
 When you're done setting it up, you can go ahead and do some configuration to your resource pack.<br/>
 
-#### 🛠️ Custom Modifiers
+## 🛠️ Custom Modifiers
 Choosing to run the code yourself allows you to customize more things.<br/>
 Example of features you may modify:
 - Name of your resource pack
