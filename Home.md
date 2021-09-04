@@ -22,6 +22,7 @@ It splits into **three specific groups** of textures.
 
 When you execute the software for the first time, these directories should be generated for you automatically.</br>
 After that, you may insert your textures there and run the program to your resource pack.</br>
+
 ![image](https://user-images.githubusercontent.com/38810661/132089844-b7154d72-732f-4d4c-a8a7-e1faa0572fc0.png)
 
 ### 💻 2. IDE Executing
@@ -33,9 +34,15 @@ You may also clone the repository and manualy build your resource pack by execut
 Just remember to prepare a valid setting to run the application without errors.</br>
 We need them because we have to specify the path to [Output](#-output-directory) and [Resources](#-resources-directory) directories.</br>
 Here's a quick tutorial on how to set it up in **IntelliJ IDEA**:</br>
-> 1. Edit the configurations </br> ![image](https://user-images.githubusercontent.com/38810661/132091028-7c655663-8412-4fce-975e-2d687b46dfd2.png)
-> 2. Create new application </br> ![image](https://user-images.githubusercontent.com/38810661/132091079-58258bb4-2dd3-4efc-ae40-82b88d59b93f.png)
-> 3. Set up **Build and run** </br> ![image](https://user-images.githubusercontent.com/38810661/132091100-20df55fa-e536-4829-b7c2-02aaae1e5869.png)
+> 1. Edit the configurations </br> 
+
+![image](https://user-images.githubusercontent.com/38810661/132091028-7c655663-8412-4fce-975e-2d687b46dfd2.png)
+> 2. Create new application </br> 
+
+![image](https://user-images.githubusercontent.com/38810661/132091079-58258bb4-2dd3-4efc-ae40-82b88d59b93f.png)
+> 3. Set up **Build and run** </br> 
+
+![image](https://user-images.githubusercontent.com/38810661/132091100-20df55fa-e536-4829-b7c2-02aaae1e5869.png)
 </br>The main class stays as `me.marcusslover.resourcepacker.core.internal.Core`,
 however, your CLI arguments must meet your exact expectations. Use `-r` argument to specify path to the [Resources](#-resources-directory) directory
 and use the `-o` argument to specify path to the [Output](#-output-directory) directory. </br>
