@@ -1,4 +1,4 @@
-There are **two ways** you can use this software in.
+There are **two ways** you can use this software.
 # 🎯 1. Direct Jar Executing
 > Java Requirements: Java 8 or higher<br/>
 
