@@ -19,10 +19,12 @@ It splits into **three specific groups** of textures.
 - itemframes - textures for items that are meant to be displayed in an item frame
 - items - textures for custom items<br/>
 
-When you execute the software for the first time, these directories should be generated for you automatically.<br/>
-After that, you may insert your textures there and run the program to your resource pack.<br/>
-
 ![image](https://user-images.githubusercontent.com/38810661/132089844-b7154d72-732f-4d4c-a8a7-e1faa0572fc0.png)
+
+When you execute the software for the first time, these directories should be generated for you automatically.<br/>
+After that, you may insert your textures there and run the program to build your resource pack.<br/>
+> All textures have to be png format and their resolution must be a power of 2 e.g. 2x2, 4x4, 8x8, 16x16, 32x32...<br/>
+> If you want what we call HD textures e.g. 400x400 or 50x100 you must use Optifine for it to render properly.
 
 # 💻 2. IDE Executing
 > Java Requirements: Java 8 or higher<br/>
