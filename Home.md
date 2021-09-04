@@ -6,6 +6,7 @@ There are **two ways** you can use this software in.
 After you download the software, put it in a separate folder and create two directories:
 `Output` and `Resources`. </br>
 Your folder should look like shown below:</br>
+
 ![image](https://user-images.githubusercontent.com/38810661/132089575-e89d0716-fa7f-4570-8154-48ca7ac41403.png)</br>
 > Make sure you set it up correctly because the program will not work properly without them.</br>
 > When you're done setting up everything, run the program to build your resource pack.
