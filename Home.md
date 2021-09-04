@@ -43,6 +43,8 @@ Example: `-r C:\Users\Mark\Desktop\CoolResourcePack\Resources -o C:\Users\Mark\D
 
 
 When you're done setting it up, you can go ahead and do some configuration to your resource pack.</br>
+
+#### 🛠️ Custom Modifiers
 Choosing to run the code yourself allows you to customize more things.</br>
 Example of features you may modify:
 - Name of your resource pack
