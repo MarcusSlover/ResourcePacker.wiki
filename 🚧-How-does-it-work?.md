@@ -44,26 +44,17 @@ We can clearly see above that each custom block model belongs to a unique varian
 
 # 🪓 Items
 As mentioned in the first paragraph, items use `CustomModelData` that makes it possibly to control the textures very easily.<br/>
-Minecraft consists of `regular items` and `block items`. **ResourcePacker** simply categorizes that by using a different set of numbers.<br/>
-
-All custom model data assigned to `regular items` starts from `700`; data assigned to `block items` starts from `7000`.<br/>
-With that being said, the first `regular item` added via **ResourcePacker** will use the `CustomModelData` equal to `700`.<br/>
-
-To make that work, our software uses `minecraft:paper` item as its worker.<br/>
+Our software uses `minecraft:paper` item as its worker to put all the textures on top of it.<br/>
 All custom generated items (which are regular items) are always type of paper and contain a unique NBT data.<br/>
 However, there are also block items which work the same but use `minecraft:note_block` instead.
 
 ## ⚖️ Item Limitations
-The limit here isn't really visible, as long as you keep the amount of items at a reasonable range.<br/>
-What I mean by that is I don't believe someone's going to need a resource pack with 10 billion items included in.<br/>
+The limit here isn't really noticeable, as long as you keep the amount of items at a reasonable range.<br/>
+What I mean by that is I don't believe someone's going to need a resource pack with 50 million items included in.<br/>
 
-The maximum amount of regular items:<br/>
-> 6999 - 700 = 6,299 (possible regular items)<br/>
-
-The maximum amount of block items:<br/>
-> 2,147,483,647 - 7000 = 2,147,476,647 (possible block items)<br/>
-
-*The limitations may change in the future*
+But finally, the answer: about 16 million units.<br/>
+Minecraft internally converts the custom model data integer to float, causing a precision loss for some numbers above 16 million.<br/>
+Therefore, you can create up to 16 million items without a problem :)
 
 ## 📋 Regular Item Model
 This is what **ResourcePacker** does to configure the **Paper** model for regular items.
@@ -76,26 +67,26 @@ This is what **ResourcePacker** does to configure the **Paper** model for regula
   "overrides": [
     {
       "predicate": {
-        "custom_model_data": 700
+        "custom_model_data": 1
       },
       "model": "packer:item/eye_fish"
     },
     {
       "predicate": {
-        "custom_model_data": 701
+        "custom_model_data": 2
       },
       "model": "packer:item/use_lights"
     },
     {
       "predicate": {
-        "custom_model_data": 702
+        "custom_model_data": 3
       },
       "model": "packer:item/free_parking"
     }
   ]
 }
 ```
-The data starts from `700` and each item has a unique custom model data.
+The data starts from `1` and each item has a unique custom model data.
 
 ## 📋 Block Item Model
 This is what **ResourcePacker** does to configure the **Note Block** model for block items.
@@ -105,23 +96,23 @@ This is what **ResourcePacker** does to configure the **Note Block** model for b
   "overrides": [
     {
       "predicate": {
-        "custom_model_data": 7000
+        "custom_model_data": 1
       },
       "model": "packer:item/dark_tile"
     },
     {
       "predicate": {
-        "custom_model_data": 7001
+        "custom_model_data": 2
       },
       "model": "packer:item/tile"
     },
     {
       "predicate": {
-        "custom_model_data": 7002
+        "custom_model_data": 3
       },
       "model": "packer:item/header_tile"
     }
   ]
 }
 ```
-The data starts from `7000` and each item has a unique custom model data.
+The data starts from `1` and each item has a unique custom model data.
