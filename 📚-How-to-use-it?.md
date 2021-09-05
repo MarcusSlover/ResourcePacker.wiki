@@ -8,7 +8,7 @@ Your folder should look like shown below:<br/>
 
 ![image](https://user-images.githubusercontent.com/38810661/132089575-e89d0716-fa7f-4570-8154-48ca7ac41403.png)<br/>
 > Make sure you set it up correctly because the program will not work properly without them.<br/>
-> When you're done setting up everything, run the program to build your resource pack.
+> When you're done setting everything up, run the program to build your resource pack.
 ## 🧭 Output Directory
 It's the place where your resource pack will be available after the building process.<br/>
 
