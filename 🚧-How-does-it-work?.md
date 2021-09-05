@@ -3,7 +3,7 @@ Before developing this software, I had to think of a solution that would allow m
 Figuring that out wasn't hard because there are already servers that use this kind of technology. (servers like OriginRealms or MineClub for example).<br/><br/>
 Again, by saying "without overriding existing textures" I mean it to a certain level. <br/>
 It is almost impossible to avoid that whilst adding blocks, however, items are much different. <br/>
-Items have this thing called `CustomModelData` that is crucial when it comes to custom texturing. <br/>
+Items have a thing called `CustomModelData` that is crucial when it comes to custom texturing. <br/>
 By attaching a special NBT tag to an item, we can easily control its texture.
 
 # 🧱 Blocks
@@ -40,19 +40,19 @@ This is what **ResourcePacker** does to configure the **Note Block** model.
 ```
 We can clearly see above that each custom block model belongs to a unique variant. <br/>
 > When the note finally reaches the Minecraft limit (23), we switch the instrument and start counting notes from 0 again.<br/>
-> That's how we achieve the uniqueness of variants that let us add custom blocks most efficiently!
+> That's how we achieve the uniqueness of variants that let us add custom blocks without a problem.
 
 # 🪓 Items
-As mentioned in the first paragraph, items use `CustomModelData` that makes it possibly to control the textures very easily.<br/>
-Our software uses `minecraft:paper` item as its worker to put all the textures on top of it.<br/>
-All custom generated items (which are regular items) are always type of paper and contain a unique NBT data.<br/>
-However, there are also block items which work the same but use `minecraft:note_block` instead.
+As mentioned in the first paragraph, items use `CustomModelData` that makes it possible to control the textures without any effort.<br/>
+Our software uses `minecraft:paper` item as its "worker" to put all the textures on top of it.<br/>
+All custom generated items (not block items) are always a paper that contains a unique NBT data.<br/>
+There are also block items that work the same but use `minecraft:note_block` item instead.
 
 ## ⚖️ Item Limitations
-The limit here isn't really noticeable, as long as you keep the amount of items at a reasonable range.<br/>
-What I mean by that is I don't believe someone's going to need a resource pack with 50 million items included in.<br/>
+The limit isn't really noticeable, as long as you keep the amount of items at a reasonable range.<br/>
+What I mean by that is I don't believe someone's going to need a resource pack with 50 million items...<br/>
 
-But finally, the answer: about 16 million units.<br/>
+But finally, the answer is about 16 million units (aka items).<br/>
 Minecraft internally converts the custom model data integer to float, causing a precision loss for some numbers above 16 million.
 Therefore, if you don't go over that, you will be fine :)
 
