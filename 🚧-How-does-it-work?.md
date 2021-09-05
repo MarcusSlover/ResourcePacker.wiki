@@ -53,8 +53,8 @@ The limit here isn't really noticeable, as long as you keep the amount of items 
 What I mean by that is I don't believe someone's going to need a resource pack with 50 million items included in.<br/>
 
 But finally, the answer: about 16 million units.<br/>
-Minecraft internally converts the custom model data integer to float, causing a precision loss for some numbers above 16 million.<br/>
-Therefore, you can create up to 16 million items without a problem :)
+Minecraft internally converts the custom model data integer to float, causing a precision loss for some numbers above 16 million.
+Therefore, if you don't go over that, you will be fine :)
 
 ## 📋 Regular Item Model
 This is what **ResourcePacker** does to configure the **Paper** model for regular items.
