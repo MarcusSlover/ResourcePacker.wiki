@@ -20,7 +20,6 @@ It splits into **three specific groups** of textures.
 - items - textures for custom items
 - sounds - ogg files for custom sounds<br/>
 
-![image]()
 When you execute the software for the first time, these directories should be generated for you automatically.<br/>
 After that, you may insert your textures there and run the program to build your resource pack.<br/>
 > All textures have to be png format and their resolution must be a power of 2 e.g. 2x2, 4x4, 8x8, 16x16, 32x32...<br/>
