@@ -37,7 +37,7 @@ Here's a quick tutorial on how to set it up in **IntelliJ IDEA**:<br/>
 > 2. Create new application<br/> ![image](https://user-images.githubusercontent.com/38810661/132091079-58258bb4-2dd3-4efc-ae40-82b88d59b93f.png)
 > 3. Set up **Build and run**<br/> ![image](https://user-images.githubusercontent.com/38810661/132091100-20df55fa-e536-4829-b7c2-02aaae1e5869.png)
 
-<br/>The main class stays as `me.marcusslover.resourcepacker.core.internal.Core`,
+<br/>The main class stays as `me.marcusslover.resourcepacker.core.packer.Core`,
 however, your CLI arguments must meet your exact expectations. <br/>Use `-r` argument to specify path to the [Resources](#-resources-directory) directory
 and use the `-o` argument to specify path to the [Output](#-output-directory) directory.<br/>
 The paths must be valid otherwise the program won't be working properly.<br/>
