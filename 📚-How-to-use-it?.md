@@ -14,7 +14,7 @@ It's the place where your resource pack will be available after the building pro
 
 ## 🧰 Resources Directory
 This directory *feeds* the program with all needed images for the generation of your resource pack.<br/>
-It splits into **three specific groups** of textures.
+It splits into **four specific groups** of textures.
 - blocks - textures for custom blocks
 - itemframes - textures for items that are meant to be displayed in an item frame
 - items - textures for custom items
