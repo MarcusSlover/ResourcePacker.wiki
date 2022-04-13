@@ -14,9 +14,9 @@ With that amount of variations we are able to use them to add our new blocks.
 ## ⚖️ Block Limitations
 Considering the information written above, if we multiply all possible note states by the amount of unique instruments, we get our limit.<br/>
 Here's the actual math:<br/>
-> 23 (all notes) x 16 (all instruments) = 368 (possible combinations)<br/>
+> 23 (all notes) x 16 (all instruments) x 2 (whether powered or not) = 736 (possible combinations)<br/>
 
-Therefore, we know the program is capable of creating 368 unique blocks without overriding any blocks other than a note block.<br/>
+Therefore, we know the program is capable of creating 736 unique blocks without overriding any blocks other than a note block.<br/>
 Imagine if we had to override existing blocks like: `stone`, `dirt,`, `grass_block`... and so on.<br/>
 That would be a disaster. Not only we demand more blocks but also we lose more original textures.<br/>
 This is why our solution is much better.
